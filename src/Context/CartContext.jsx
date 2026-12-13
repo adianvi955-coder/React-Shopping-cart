@@ -4,7 +4,7 @@ import { createContext, useContext, useState, useMemo } from "react";
 
 const CartContext = createContext();
 
-import { initialProducts } from "../data/product";
+import { initialProducts } from "../Data/Product";
 
 export const CartProvider = (props) => {
   const [cart, setCart] = useState([]);
