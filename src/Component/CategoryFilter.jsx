@@ -1,6 +1,6 @@
 import React from "react";
 
-import { initialProducts } from "../data/product";
+import { initialProducts } from "../Data/Product";
 
 import { Tag } from "lucide-react";
 
